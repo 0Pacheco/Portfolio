@@ -1,0 +1,146 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0f0f1a;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* SOBRE MIM */
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.about-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  color: #a855f7;
+}
+
+.about-text p {
+  margin-bottom: 15px;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.contact a {
+  color: #a855f7;
+  text-decoration: none;
+}
+
+.about-photo img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  margin-left: 40px;
+  object-fit: cover;
+}
+
+/* HABILIDADES */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skill {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.3s ease;
+}
+
+.skill img {
+  width: 30px;
+  height: 30px;
+}
+
+.skill:hover {
+  transform: scale(1.05);
+}
+
+/* PROJETOS */
+.projects h2 {
+  text-align: center;
+  color: #a855f7;
+  margin-bottom: 30px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.project-info {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-info h3 {
+  margin-bottom: 10px;
+}
+
+.project-info p {
+  flex: 1;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.btn-project {
+  display: inline-block;
+  padding: 8px 15px;
+  background: #6366f1;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn-project:hover {
+  background: #4f46e5;
+}
+
+.soon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
